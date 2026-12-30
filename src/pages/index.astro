@@ -1,11 +1,318 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title="Senura Chamalka — Personal Portfolio">
+  <div class="bg-[#07070c] text-white">
+
+    <!-- ================= BIG HERO PANEL WITH MOTION ================= -->
+    <section class="px-3 pt-3 pb-3">
+      <div class="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-[#1a103c] via-[#2b1768] to-[#0e0b24] min-h-[92vh] flex flex-col justify-between border border-white/15 shadow-2xl">
+
+        <!-- Giant faded watermark behind photo -->
+        <div class="pointer-events-none select-none absolute inset-x-0 top-12 flex justify-center z-0">
+          <span class="text-[26vw] font-black tracking-tighter text-white/[0.07] leading-none animate-watermark">SENURA</span>
+        </div>
+
+        <!-- Animated grid lines + crosshairs -->
+        <div class="absolute inset-0 grid-lines pointer-events-none opacity-60 z-0"></div>
+        <div class="crosshair top-24 left-[25%]"></div>
+        <div class="crosshair top-24 left-[75%]"></div>
+        <div class="crosshair top-[58%] left-[6%]"></div>
+        <div class="crosshair top-[58%] right-[6%]"></div>
+        <div class="crosshair bottom-[10%] left-[6%]"></div>
+        <div class="crosshair bottom-[10%] right-[6%]"></div>
+
+        <!-- MIDDLE: manifesto + BIGGER PORTRAIT -->
+        <div class="relative z-20 flex-1 grid grid-cols-12 items-center px-6 md:px-10 pt-6">
+
+          <div class="col-span-12 lg:col-span-3 order-2 lg:order-1 mt-6 lg:mt-0">
+            <p class="text-xs md:text-sm font-semibold uppercase tracking-wider leading-relaxed text-white/95">
+              I DESIGN & BUILD USER-CENTERED DIGITAL<br>
+              EXPERIENCES THAT ARE SIMPLE,<br>
+              SMART AND IMPACTFUL.
+            </p>
+            <p class="mt-4 text-xs text-white/70 max-w-[240px]">
+              CS Undergraduate @ SLIIT City Uni · Aspiring Software Engineer · Java, Web & AI
+            </p>
+          </div>
+
+          <!-- MUCH BIGGER PORTRAIT + MOTION -->
+          <div class="col-span-12 lg:col-span-6 order-1 lg:order-2 relative flex justify-center items-end perspective">
+            <!-- Pulsing glow behind photo -->
+            <div class="absolute w-[420px] h-[420px] rounded-full bg-indigo-500/35 blur-[110px] animate-pulse-glow"></div>
+            <div class="absolute w-[280px] h-[280px] rounded-full bg-purple-500/25 blur-[80px] animate-pulse-glow delay-1000"></div>
+
+            <!-- Floating 3D portrait card -->
+            <div class="relative w-full max-w-[620px] aspect-[4/5] rounded-[32px] overflow-hidden border border-white/25 shadow-[0_40px_100px_-20px_rgba(99,102,241,0.55)] card-3d float-slow group">
+              <img
+                src="/profile.jpg"
+                alt="Senura Chamalka"
+                class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-105"
+              />
+              <!-- Animated soft sheen sweep -->
+              <div class="absolute inset-0 bg-gradient-to-tr from-indigo-500/10 via-transparent to-white/10 pointer-events-none"></div>
+              <!-- Bottom fade for giant name overlap -->
+              <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#120d2e] via-[#120d2e]/70 to-transparent"></div>
+              <!-- Tiny live badge top-right -->
+              <span class="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-[11px] font-bold text-white flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                Open to Work
+              </span>
+            </div>
+
+            <!-- Rotating ✳ asterisk floating beside portrait -->
+            <span class="hidden lg:block absolute -left-8 top-10 text-5xl text-indigo-400/70 spin-slow select-none">✳</span>
+          </div>
+
+          <!-- Right floating tilted project card -->
+          <div class="hidden lg:flex col-span-3 justify-end order-3">
+            <a href="/projects" class="floaty block w-48 rounded-2xl bg-white p-2.5 text-neutral-900 shadow-2xl rotate-3 hover:rotate-0 hover:scale-105 transition border border-white/40">
+              <img src="/project-miloctober.jpg" alt="MILOCTOBER" class="w-full h-28 object-cover rounded-xl" />
+              <div class="flex justify-between items-center mt-2.5 text-[10px] font-bold uppercase tracking-wider">
+                <span>✳ MILOCTOBER</span>
+                <span class="text-indigo-600">/WebGL</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- BOTTOM ROW: ©2026 + HUGE NAME + BLACK CONTACT CARD -->
+        <div class="relative z-30 px-6 md:px-10 pb-8 pt-4 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <p class="text-xs font-semibold mb-2 text-white/80 tracking-wider">©2026</p>
+            <h1 class="text-[16vw] md:text-[10vw] font-black tracking-tighter leading-[0.82] text-white drop-shadow-2xl">
+              SENURA
+            </h1>
+          </div>
+
+          <div class="self-start md:self-end flex items-center gap-3 bg-black/90 backdrop-blur-md text-white rounded-2xl p-3 pr-3.5 shadow-2xl border border-white/15">
+            <img src="/profile.jpg" alt="Senura" class="w-12 h-12 rounded-xl object-cover" />
+            <div class="leading-tight">
+              <div class="text-[10px] text-neutral-400">Let's Talk</div>
+              <div class="text-sm font-bold">Senura Chamalka</div>
+              <div class="text-[10px] text-neutral-400">CS Undergrad · Software Dev</div>
+            </div>
+            <a href="#contact" class="ml-2 w-9 h-9 rounded-xl bg-white text-black flex items-center justify-center font-black text-lg hover:scale-110 transition">
+              ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= LIGHT EDITORIAL BODY ================= -->
+    <section class="bg-[#f7f6f2] text-neutral-900 rounded-t-[36px] mt-2">
+
+      <!-- INTRO + TOOLS -->
+      <div class="max-w-7xl mx-auto px-6 py-16 grid lg:grid-cols-12 gap-10 items-center border-b border-neutral-200">
+        <div class="lg:col-span-6">
+          <span class="inline-block text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-md bg-indigo-100 text-indigo-700 mb-5">
+            ✳ BETTER DIGITAL JOURNEYS
+          </span>
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight leading-[1.05]">
+            I turn complex ideas into <span class="text-neutral-400">clean, reliable software.</span>
+          </h2>
+          <p class="text-neutral-600 mt-5 max-w-lg">
+            From full-stack web platforms and Android apps to Java desktop systems and immersive WebGL experiences — focused on clarity, performance and real user value.
+          </p>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="text-xs font-bold uppercase tracking-widest text-neutral-500 mb-4">Tools & Technologies</div>
+          <div class="flex flex-wrap gap-2.5 font-bold text-sm text-neutral-600">
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">Java</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">Next.js</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">React</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">Node.js</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">PHP</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">MySQL</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">Firebase</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">Three.js</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">GSAP</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200">AWS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICES -->
+      <div id="services" class="max-w-7xl mx-auto px-6 py-16 border-b border-neutral-200">
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-neutral-500 mb-3">
+          <span class="px-2 py-1 rounded bg-indigo-100 text-indigo-700">✳ Capabilities</span>
+        </div>
+        <h2 class="text-4xl md:text-6xl font-black tracking-tight mb-10">WHAT I BUILD.</h2>
+
+        <div class="divide-y divide-neutral-200 border-y border-neutral-200">
+          <div class="py-8 grid md:grid-cols-12 gap-6 items-center">
+            <span class="md:col-span-1 text-sm font-bold text-indigo-600">01</span>
+            <div class="md:col-span-4">
+              <h3 class="text-2xl font-black">Full-Stack Web Apps</h3>
+              <p class="text-neutral-500 text-sm mt-2">Next.js, React, Node.js, PHP and SQL platforms with auth, dashboards and APIs.</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Next.js</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">React</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">SQL</span>
+              </div>
+            </div>
+            <div class="md:col-span-7 flex justify-end">
+              <img src="/ProStock.jpg" alt="Full-Stack Web Apps" class="w-full max-w-md h-40 object-cover rounded-2xl border border-neutral-200" />
+            </div>
+          </div>
+
+          <div class="py-8 grid md:grid-cols-12 gap-6 items-center">
+            <span class="md:col-span-1 text-sm font-bold text-indigo-600">02</span>
+            <div class="md:col-span-4">
+              <h3 class="text-2xl font-black">Android & Java Desktop</h3>
+              <p class="text-neutral-500 text-sm mt-2">Java Android apps with Retrofit + Firebase, and Java Swing + MySQL desktop systems.</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Java</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Android</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Firebase</span>
+              </div>
+            </div>
+            <div class="md:col-span-7 flex justify-end">
+              <img src="/GreenLoop.jpg" alt="Android & Java Desktop" class="w-full max-w-md h-40 object-cover rounded-2xl border border-neutral-200" />
+            </div>
+          </div>
+
+          <div class="py-8 grid md:grid-cols-12 gap-6 items-center">
+            <span class="md:col-span-1 text-sm font-bold text-indigo-600">03</span>
+            <div class="md:col-span-4">
+              <h3 class="text-2xl font-black">Immersive 3D WebGL</h3>
+              <p class="text-neutral-500 text-sm mt-2">Three.js shaders, GSAP ScrollTrigger, Lenis smooth scroll and interactive 3D interfaces.</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Three.js</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">GSAP</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Lenis</span>
+              </div>
+            </div>
+            <div class="md:col-span-7 flex justify-end">
+              <img src="/project-miloctober.jpg" alt="Immersive 3D WebGL" class="w-full max-w-md h-40 object-cover rounded-2xl border border-neutral-200" />
+            </div>
+          </div>
+
+          <div class="py-8 grid md:grid-cols-12 gap-6 items-center">
+            <span class="md:col-span-1 text-sm font-bold text-indigo-600">04</span>
+            <div class="md:col-span-4">
+              <h3 class="text-2xl font-black">AI, Cloud & Realtime</h3>
+              <p class="text-neutral-500 text-sm mt-2">Go WebSockets, Express + MongoDB backends, Generative AI/LLM fundamentals and AWS cloud.</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">Go</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">MongoDB</span>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-200 font-semibold">AWS</span>
+              </div>
+            </div>
+            <div class="md:col-span-7 flex justify-end">
+              <img src="/CampusTracker.jpg" alt="AI Cloud & Realtime" class="w-full max-w-md h-40 object-cover rounded-2xl border border-neutral-200" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SELECTED WORK -->
+      <div id="work" class="max-w-7xl mx-auto px-6 py-16 border-b border-neutral-200">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-indigo-100 text-indigo-700 mb-4">✳ Portfolio</span>
+        <div class="flex flex-col md:flex-row justify-between items-end gap-4 mb-10">
+          <h2 class="text-5xl md:text-7xl font-black tracking-tight leading-none">SELECTED WORK.</h2>
+          <a href="/projects" class="font-bold text-sm underline underline-offset-4 hover:text-indigo-600 transition">View all 8 with videos →</a>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <a href="/projects" class="group rounded-3xl overflow-hidden bg-neutral-900 text-white relative h-72 block">
+            <img src="/project-miloctober.jpg" alt="MILOCTOBER" class="img-zoom w-full h-full object-cover opacity-90" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+              <span class="text-xs font-bold uppercase text-amber-400">WebGL / E-Commerce</span>
+              <h3 class="text-2xl font-black mt-1">MILOCTOBER</h3>
+              <p class="text-sm text-white/70 mt-1">Three.js liquid shader + GSAP scroll</p>
+            </div>
+          </a>
+
+          <a href="/projects" class="group rounded-3xl overflow-hidden bg-neutral-900 text-white relative h-72 block">
+            <img src="/ProStock.jpg" alt="PRO STOCK" class="img-zoom w-full h-full object-cover opacity-90" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+              <span class="text-xs font-bold uppercase text-cyan-400">FinTech / SaaS</span>
+              <h3 class="text-2xl font-black mt-1">PRO STOCK</h3>
+              <p class="text-sm text-white/70 mt-1">CSE portfolio tracker with live prices</p>
+            </div>
+          </a>
+
+          <a href="/projects" class="group rounded-3xl overflow-hidden bg-neutral-900 text-white relative h-72 block">
+            <img src="/CampusTracker.jpg" alt="CampusTracker" class="img-zoom w-full h-full object-cover opacity-90" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+              <span class="text-xs font-bold uppercase text-blue-400">Full-Stack</span>
+              <h3 class="text-2xl font-black mt-1">CampusTracker</h3>
+              <p class="text-sm text-white/70 mt-1">Campus issue reporting system</p>
+            </div>
+          </a>
+
+          <a href="/projects" class="group rounded-3xl overflow-hidden bg-neutral-900 text-white relative h-72 block">
+            <img src="/ZYNC.jpg" alt="ZYNC" class="img-zoom w-full h-full object-cover opacity-90" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">
+              <span class="text-xs font-bold uppercase text-rose-400">PHP / E-Commerce</span>
+              <h3 class="text-2xl font-black mt-1">ZYNC</h3>
+              <p class="text-sm text-white/70 mt-1">Clothing store with PDF invoices</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- CONTACT + FOOTER -->
+      <div id="contact" class="max-w-7xl mx-auto px-6 py-16 border-t border-neutral-200 grid lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-7">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-indigo-100 text-indigo-700 mb-4">✳ Contact</span>
+          <h2 class="text-5xl md:text-7xl font-black tracking-tight leading-none mb-6">
+            LET'S<br>WORK TOGETHER.
+          </h2>
+          <p class="text-neutral-500 max-w-lg">
+            Open to software engineering internships, freelance builds, and collaborations. Click the email to copy or open Gmail.
+          </p>
+        </div>
+        <div class="lg:col-span-5 bg-white border border-neutral-200 rounded-3xl p-7 shadow-sm space-y-4">
+          <div class="text-xs font-bold uppercase tracking-wider text-neutral-400">Reach Out to Me</div>
+          <button id="copy-main-email" type="button" class="w-full text-left bg-neutral-100 hover:bg-neutral-200 transition rounded-xl p-4 font-bold text-sm flex items-center justify-between">
+            <span>senuchamalka21@gmail.com</span>
+            <span id="copy-label" class="text-xs bg-black text-white px-2.5 py-1 rounded-full">Copy</span>
+          </button>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=senuchamalka21@gmail.com&su=Portfolio%20Inquiry" target="_blank" class="block w-full text-center bg-black text-white font-bold py-3.5 rounded-xl hover:bg-neutral-800 transition text-sm">
+            Open in Gmail →
+          </a>
+          <div class="flex gap-4 pt-2 text-xs font-bold">
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" class="underline hover:text-indigo-600">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/senura-chamalka-a59012414/" target="_blank" class="underline hover:text-indigo-600">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GIANT WORDMARK -->
+      <div class="overflow-hidden px-6 pb-2">
+        <div class="text-[18vw] font-black tracking-tighter leading-none text-neutral-200 select-none">
+          SENURA
+        </div>
+      </div>
+
+      <!-- BOTTOM BAR -->
+      <div class="border-t border-neutral-200 max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-neutral-500">
+        <span>© {new Date().getFullYear()} Senura Chamalka · Portfolio®</span>
+        <span>Moratuwa, Sri Lanka · SLIIT City Uni</span>
+        <a href="#" class="font-bold hover:text-black transition">Back to top ↑</a>
+      </div>
+
+    </section>
+  </div>
+
+  <script is:inline>
+    const btn = document.getElementById('copy-main-email');
+    const label = document.getElementById('copy-label');
+    if (btn && label) {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('senuchamalka21@gmail.com');
+          label.textContent = 'Copied ✓';
+          setTimeout(() => { label.textContent = 'Copy'; }, 1800);
+        } catch {
+          label.textContent = 'Select';
+        }
+      });
+    }
+  </script>
+</BaseLayout>

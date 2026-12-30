@@ -1,0 +1,298 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Work — Senura Chamalka">
+  <div class="bg-[#f7f6f2] text-neutral-900 min-h-screen">
+
+    <!-- TOP INDIGO BANNER -->
+    <section class="bg-gradient-to-br from-[#1a103c] via-[#2b1768] to-[#0e0b24] text-white relative overflow-hidden border-b border-black/10">
+      <div class="absolute inset-0 grid-lines pointer-events-none opacity-50"></div>
+      <div class="crosshair top-8 left-[25%]"></div>
+      <div class="crosshair top-8 left-[75%]"></div>
+      <div class="max-w-7xl mx-auto px-6 py-14 relative z-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-white/10 mb-3">✳ Portfolio</span>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tighter leading-none">ALL PROJECTS.</h1>
+        <p class="text-white/80 mt-4 max-w-xl text-sm md:text-base">
+          8 full-stack, mobile, desktop, and WebGL projects. Click any project card to auto-play its live demo video.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS GRID -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- 1. MILOCTOBER -->
+        <div id="card-miloctober" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/project-miloctober.jpg" alt="MILOCTOBER" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-indigo-600">UI/UX / Creative WebGL</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">MILOCTOBER</h2>
+            <p class="text-neutral-500 text-sm mb-4">Luxury chocolate brand site built with Three.js WebGL liquid shader, GSAP ScrollTrigger horizontal pinning, Lenis smooth scroll, magnetic buttons, and 3D glassmorphism cards.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Three.js</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">GSAP</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Lenis</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 2. PRO STOCK -->
+        <div id="card-prostock" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/ProStock.jpg" alt="PRO STOCK" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-cyan-600">FinTech / Full-Stack SaaS</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">PRO STOCK</h2>
+            <p class="text-neutral-500 text-sm mb-4">Cloud-synced CSE portfolio tracker with live price API, PDF/CSV statement import, candlestick trading terminal, sector radar & treemap heatmaps, dividend tracker, price alerts, and Supabase auth.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Next.js</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Supabase</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Recharts</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 3. CAMPUS TRACKER -->
+        <div id="card-campus" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/CampusTracker.jpg" alt="CampusTracker" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-blue-600">Full-Stack Web App</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">CampusTracker</h2>
+            <p class="text-neutral-500 text-sm mb-4">Smart campus issue reporting & resolution system with Cloudinary photo upload, JWT auth, admin role management, dark mode, and search/sort.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">React</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Node.js</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Cloudinary</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 4. COLLABEDIT -->
+        <div id="card-collab" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/CollabEdit.jpg" alt="CollabEdit" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-purple-600">Realtime Systems</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">CollabEdit</h2>
+            <p class="text-neutral-500 text-sm mb-4">Real-time multi-user collaborative text editor with Go WebSocket pub/sub sync, live user presence sidebar, and smart cursor preservation.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Go</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">WebSockets</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 5. FUEL QR SYSTEM -->
+        <div id="card-fuel" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/Fuel%20QR%20System.jpg" alt="Fuel QR System" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-emerald-600">Backend / QR System</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">Fuel QR System</h2>
+            <p class="text-neutral-500 text-sm mb-4">Vehicle fuel registration and QR verification backend built with Express, MongoDB/Mongoose, and REST APIs.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Express</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">MongoDB</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 6. GREENLOOP -->
+        <div id="card-greenloop" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/GreenLoop.jpg" alt="GreenLoop" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-green-600">Desktop / Supply Chain</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">GreenLoop</h2>
+            <p class="text-neutral-500 text-sm mb-4">Eco-friendly packaging supply system in Java Swing + MySQL with DAO architecture, stock alerts, client/agent management, email notifications, and monthly sales reports.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Java</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">MySQL</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 7. SHOPLK -->
+        <div id="card-shoplk" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/ShopLK.jpg" alt="ShopLK" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-indigo-600">Android / E-Commerce</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">ShopLK</h2>
+            <p class="text-neutral-500 text-sm mb-4">Native Android shopping app with Retrofit API product listing, Firebase realtime cart, checkout, order history, and user profile.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Java</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">Android</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- 8. ZYNC -->
+        <div id="card-zync" class="card-3d group cursor-pointer rounded-3xl border border-neutral-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition">
+          <div class="relative h-64 overflow-hidden">
+            <img src="/ZYNC.jpg" alt="ZYNC" class="img-zoom w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+              <span class="w-16 h-16 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl font-black shadow-xl">▶</span>
+            </div>
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold">Click to Watch Video</span>
+          </div>
+          <div class="p-7">
+            <span class="text-xs font-bold uppercase text-rose-600">PHP / E-Commerce</span>
+            <h2 class="text-2xl font-black mt-1 mb-2">ZYNC</h2>
+            <p class="text-neutral-500 text-sm mb-4">Full PHP + MySQL clothing store with sessions, CSRF security, avatar uploads, order history, admin management, and printable PDF invoices.</p>
+            <div class="flex gap-2 flex-wrap mb-5">
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">PHP</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 border border-neutral-200 font-semibold">MySQL</span>
+            </div>
+            <a href="https://github.com/senuchamalka21-boop" target="_blank" onclick="event.stopPropagation()" class="font-bold text-sm underline hover:text-indigo-600">GitHub →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIDEO MODALS -->
+    <div id="modal-miloctober" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-miloctober" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-miloctober" src="/miloctober-demo.mp4" poster="/project-miloctober.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-prostock" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-prostock" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-prostock" src="/ProStock.mp4" poster="/ProStock.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-campus" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-campus" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-campus" src="/CampusTracker.mp4" poster="/CampusTracker.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-collab" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-collab" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-collab" src="/CollabEdit.mp4" poster="/CollabEdit.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-fuel" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-fuel" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-fuel" src="/Fuel%20QR%20System.mp4" poster="/Fuel%20QR%20System.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-greenloop" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-greenloop" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-greenloop" src="/GreenLoop.mp4" poster="/GreenLoop.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-shoplk" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-shoplk" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-shoplk" src="/ShopLK.mp4" poster="/ShopLK.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <div id="modal-zync" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+      <div class="relative w-full max-w-5xl">
+        <button data-close="modal-zync" class="absolute -top-12 right-0 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-sm font-bold">Close ✕</button>
+        <video data-video="modal-zync" src="/ZYNC.mp4" poster="/ZYNC.jpg" controls playsinline class="w-full max-h-[80vh] rounded-2xl bg-black border border-white/20"></video>
+      </div>
+    </div>
+
+    <script is:inline>
+      const map = [
+        ['card-miloctober', 'modal-miloctober'],
+        ['card-prostock', 'modal-prostock'],
+        ['card-campus', 'modal-campus'],
+        ['card-collab', 'modal-collab'],
+        ['card-fuel', 'modal-fuel'],
+        ['card-greenloop', 'modal-greenloop'],
+        ['card-shoplk', 'modal-shoplk'],
+        ['card-zync', 'modal-zync'],
+      ];
+
+      map.forEach(([cardId, modalId]) => {
+        const card = document.getElementById(cardId);
+        const modal = document.getElementById(modalId);
+        const video = modal?.querySelector('video');
+        const closeBtn = modal?.querySelector(`[data-close="${modalId}"]`);
+        if (!card || !modal || !video) return;
+
+        const open = () => {
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          video.currentTime = 0;
+          video.play();
+        };
+        const close = () => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          video.pause();
+        };
+
+        card.addEventListener('click', open);
+        closeBtn?.addEventListener('click', close);
+        modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) close();
+        });
+      });
+    </script>
+
+  </div>
+</BaseLayout>

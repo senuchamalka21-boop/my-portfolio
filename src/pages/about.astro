@@ -1,0 +1,174 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="About — Senura Chamalka">
+  <div class="bg-[#f7f6f2] text-neutral-900 min-h-screen">
+
+    <!-- INDIGO TOP BANNER -->
+    <section class="bg-gradient-to-br from-[#1a103c] via-[#2b1768] to-[#0e0b24] text-white relative overflow-hidden border-b border-black/10">
+      <div class="absolute inset-0 grid-lines pointer-events-none opacity-50"></div>
+      <div class="max-w-7xl mx-auto px-6 py-14 relative z-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-white/10 mb-3">✳ About Me</span>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tighter leading-none">CS UNDERGRAD & BUILDER.</h1>
+        <p class="text-white/80 mt-4 max-w-xl text-sm md:text-base">
+          CS Undergraduate @ SLIIT City Uni · Aspiring Software Engineer · AI & Machine Learning · Java & Web Development
+        </p>
+      </div>
+    </section>
+
+    <!-- MAIN ABOUT BODY -->
+    <section class="max-w-7xl mx-auto px-6 py-16 grid lg:grid-cols-12 gap-12 items-start">
+      
+      <div class="lg:col-span-5">
+        <div class="rounded-3xl border border-neutral-200 bg-white p-4 shadow-sm">
+          <div class="rounded-2xl overflow-hidden aspect-square">
+            <img src="/profile.jpg" alt="Senura Chamalka" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4 text-center">
+            <h2 class="text-xl font-black text-neutral-900">Senura Chamalka</h2>
+            <p class="text-sm text-neutral-500 mt-1">Moratuwa, Western Province, Sri Lanka</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <p class="text-neutral-700 text-lg leading-relaxed mb-4">
+          🎓 <strong>Computer Science Undergraduate</strong> at SLIIT City University · 💻 Aspiring Software Engineer · 🤖 AI & Machine Learning · ☕ Java & Web Development
+        </p>
+        <p class="text-neutral-500 leading-relaxed mb-8">
+          Hi, I'm <strong class="text-neutral-900">Senura Chamalka</strong>. I'm passionate about building complete software products — from full-stack web applications and Android apps to AI-powered tools, desktop systems, and immersive WebGL 3D websites.
+        </p>
+
+        <div class="mb-8">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-neutral-500 mb-3">Core Skills (Current)</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-4 py-2 rounded-full bg-indigo-600 text-white text-sm font-bold">Java & OOP</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200 text-sm font-semibold text-neutral-700">HTML5 & CSS3</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200 text-sm font-semibold text-neutral-700">JavaScript</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200 text-sm font-semibold text-neutral-700">Python (Basic)</span>
+            <span class="px-4 py-2 rounded-full bg-white border border-neutral-200 text-sm font-semibold text-neutral-700">SQL / MySQL</span>
+          </div>
+        </div>
+
+        <div class="mb-8">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-neutral-500 mb-3">AI, Cloud & Tools</h3>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="p-4 rounded-2xl bg-white border border-neutral-200">
+              <div class="text-sm font-bold">Artificial Intelligence (AI)</div>
+              <div class="text-xs text-neutral-500 mt-1">Introduction to Modern AI (Cisco)</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-neutral-200">
+              <div class="text-sm font-bold">Generative AI & LLMs</div>
+              <div class="text-xs text-neutral-500 mt-1">IBM Generative AI Essentials · Google AI Studio</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-neutral-200">
+              <div class="text-sm font-bold">Amazon Web Services (AWS)</div>
+              <div class="text-xs text-neutral-500 mt-1">AWS Knowledge: Cloud Fundamentals Badge</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-neutral-200">
+              <div class="text-sm font-bold">Web & App Stack</div>
+              <div class="text-xs text-neutral-500 mt-1">React, Next.js, Node.js, Firebase, Supabase, Three.js</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="https://github.com/senuchamalka21-boop" target="_blank" rel="noopener noreferrer" class="bg-black text-white font-bold px-7 py-3.5 rounded-full hover:bg-neutral-800 transition">
+            GitHub Profile →
+          </a>
+          <a href="https://www.linkedin.com/in/senura-chamalka-a59012414/" target="_blank" rel="noopener noreferrer" class="bg-indigo-600 text-white font-bold px-7 py-3.5 rounded-full hover:bg-indigo-700 transition">
+            LinkedIn →
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=senuchamalka21@gmail.com&su=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer" class="bg-white border border-neutral-300 text-neutral-900 font-bold px-7 py-3.5 rounded-full hover:bg-neutral-100 transition">
+            Email Me (Gmail) →
+          </a>
+        </div>
+
+        <div class="mt-5 flex flex-wrap items-center gap-3 text-sm text-neutral-500">
+          <span>Direct email:</span>
+          <span id="about-email" class="text-neutral-900 font-bold">senuchamalka21@gmail.com</span>
+          <button id="about-copy-btn" type="button" class="px-3 py-1 rounded-full bg-neutral-200 text-xs font-bold text-neutral-800 hover:bg-neutral-300 transition">
+            Copy
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKING CONTACT FORM SECTION -->
+    <section class="max-w-7xl mx-auto px-6 pb-20 border-t border-neutral-200 pt-16">
+      <span class="inline-block text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-indigo-100 text-indigo-700 mb-4">✳ Send a Message</span>
+      <div class="grid lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5">
+          <h2 class="text-4xl md:text-5xl font-black tracking-tight leading-none mb-4">LET'S TALK.</h2>
+          <p class="text-neutral-500 text-sm max-w-md">
+            Fill the form and it will open Gmail ready to send to <strong>senuchamalka21@gmail.com</strong> — or copy the email directly.
+          </p>
+        </div>
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="bg-white border border-neutral-200 rounded-3xl p-6 md:p-8 space-y-4 shadow-sm">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-500 mb-1">Full Name</label>
+                <input id="cf-name" type="text" required placeholder="Your name" class="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3 text-sm outline-none focus:border-indigo-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-neutral-500 mb-1">Email</label>
+                <input id="cf-email" type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3 text-sm outline-none focus:border-indigo-500" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-neutral-500 mb-1">Subject</label>
+              <input id="cf-subject" type="text" required placeholder="Project inquiry / Internship / Collaboration" class="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3 text-sm outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-neutral-500 mb-1">Message</label>
+              <textarea id="cf-message" rows="4" required placeholder="Tell me about your project or opportunity..." class="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-3 text-sm outline-none focus:border-indigo-500"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="submit" class="bg-indigo-600 text-white font-bold px-7 py-3.5 rounded-full hover:bg-indigo-700 transition text-sm">
+                Send via Gmail →
+              </button>
+              <span id="cf-status" class="text-xs text-neutral-500"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    // Copy email button
+    const copyBtn = document.getElementById('about-copy-btn');
+    const emailEl = document.getElementById('about-email');
+    if (copyBtn && emailEl) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(emailEl.textContent.trim());
+          copyBtn.textContent = 'Copied ✓';
+          setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1800);
+        } catch {
+          copyBtn.textContent = 'Select above';
+        }
+      });
+    }
+
+    // Contact form → opens Gmail compose with filled fields (always works, no backend needed)
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('cf-status');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('cf-name').value.trim();
+        const email = document.getElementById('cf-email').value.trim();
+        const subject = document.getElementById('cf-subject').value.trim();
+        const message = document.getElementById('cf-message').value.trim();
+
+        const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${encodeURIComponent(message)}`;
+        const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=senuchamalka21@gmail.com&su=${encodeURIComponent(subject)}&body=${body}`;
+        window.open(gmailUrl, '_blank');
+        if (status) status.textContent = 'Opening Gmail with your message...';
+      });
+    }
+  </script>
+</BaseLayout>
